@@ -1,0 +1,2 @@
+# Neupane_Fiete_Jazayeri_mental_navigation
+Code for reproducing all plots in Neupane_Fiete_Jazayeri_mental_navigation_Nature_2024
