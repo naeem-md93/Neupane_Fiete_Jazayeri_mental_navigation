@@ -11,3 +11,8 @@ matplotlib
 seaborn
 notebook
 jupyterlab
+cython
+setuptools
+wheel
+cython-lint
+oct2py

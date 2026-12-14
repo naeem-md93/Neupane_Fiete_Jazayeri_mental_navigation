@@ -1,3 +1,7 @@
 .vscode/
+**/__pycache__/
+**/build/
+**/cython_debug/
+*.pyc
 Neupane_Fiete_Jazayeri_mental_navigation-main/
 Neupane_Fiete_Jazayeri_mental_navigation-main.zip
